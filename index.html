@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tori 포트폴리오</title>
-<meta name="description" content="AI 영상 크리에이터 Tori(이한승)의 포트폴리오. 1인 제작 AI 드라마 「위험한 러닝메이트」 외.">
+<meta name="description" content="AI 영상 크리에이터 Tori(이한승)의 포트폴리오. 1인 제작 애니메이션 「산타에게 여친을 빌었더니 PT쌤이 왔다」, 드라마 「위험한 러닝메이트」 외.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Tori 포트폴리오 | AI 영상 크리에이터">
 <meta property="og:description" content="세상에 없는 이야기를 기획하고, AI로 직접 화면에 옮깁니다.">
@@ -16,7 +16,7 @@
 <style>
 /* VOICE occasion: a director's screening room, hushed and cinematic
    IDEA a film festival screening programme: each work is an entry with its reel, credits and notes
-   PICTURE the drama itself, a full-bleed muted loop of eyes, tails and wolves, title in its lower corner
+   PICTURE the two solo works, a full-bleed muted loop: the 2D anime first, then the drama, title in its lower corner
    COLOUR night ground #0c0d11, paper ink #ece5d8, fox-fire #e6a03c for what matters, wolf blue #8fb3d6 as support
    TYPE Song Myung for titles and loglines, Noto Sans KR for text
    LAYOUT laptop: wide letterboxed reel with the name in its corner, figures in one ruled row, works as wide entries alternating sides; phone: everything stacks, reel first */
@@ -129,37 +129,130 @@ hr.rule{border:0;border-top:1px solid var(--line);margin:0}
 @media(max-width:820px){.work-top,.entry,.entry.flip,.proc,.contact{grid-template-columns:minmax(0,1fr)}.entry.flip .player{order:0}.shorts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){nav{position:static}.flow{grid-template-columns:minmax(0,1fr)}.flow li{padding:16px 0 18px}.flow li+li{border-left:0;border-top:1px solid var(--line)}.flow li+li::before{display:block;left:50%;top:-11px;margin-left:-9px;content:"↓"}.flow li:nth-child(4)::before{display:block}.learn{grid-template-columns:minmax(0,1fr)}.facts,.nums{grid-template-columns:minmax(0,1fr)}.facts a+a,.nums div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}.facts a{padding:16px 0}.nums div{padding:14px 0}.eps{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{height:70svh}.credits{grid-template-columns:minmax(0,1fr);gap:2px}.credits dd{margin-bottom:10px}nav ul{gap:2px 16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.hero .seg{visibility:hidden}.hero .seg.on{visibility:visible}
+.facts.four{grid-template-columns:repeat(5,minmax(0,1fr))}
+.facts.four a{padding-right:14px}.facts.four a+a{padding-left:16px}
+.facts.four b{font-size:clamp(22px,1.95vw,25px);white-space:nowrap}.facts.four span{word-break:keep-all}
+.cast{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.cast figure,.wear figure,.fix figure,.scenes img{margin:0}
+.cast img{width:100%;aspect-ratio:16/9;object-fit:cover;background:#e9e9ea}
+.cast figcaption{margin-top:10px;font-size:15px;color:var(--mute)}
+.cast figcaption b{color:var(--ink);font-weight:500}
+.wear{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.wear img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.wear figcaption{margin-top:8px;font-size:14px;color:var(--mute)}
+.fixes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,3.5vw,44px) clamp(20px,3vw,36px)}
+.fix .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+.fix figure{position:relative}
+.fix img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.fix figcaption{position:absolute;left:0;bottom:0;padding:5px 12px;background:rgba(12,13,17,.86);font-size:14px;font-weight:500;line-height:1.4}
+.fix figure:last-child figcaption{color:var(--fox)}
+.fix h4{margin:14px 0 0;font-family:"Song Myung",serif;font-weight:400;font-size:22px;line-height:1.3}
+.fix p{margin:6px 0 0;font-size:15px}
+.fix p span{color:var(--mute)}
+.scenes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.scenes img{width:100%;aspect-ratio:16/9;object-fit:cover}
+@media(max-width:1000px){.facts.four{grid-template-columns:repeat(2,minmax(0,1fr))}.facts.four a:nth-child(odd){padding-left:0;border-left:0}.facts.four a:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:820px){.fixes{grid-template-columns:minmax(0,1fr)}.cast{grid-template-columns:minmax(0,1fr)}.scenes{grid-template-columns:repeat(2,minmax(0,1fr))}.wear{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.wear figure{flex:0 0 42%;scroll-snap-align:start}}
+@media(max-width:600px){.facts.four{grid-template-columns:minmax(0,1fr)}.facts.four a+a{border-top:1px solid var(--line);border-left:0;padding-left:0}}
 </style>
 </head>
 <body>
 <nav aria-label="주요 메뉴">
   <a class="me" href="#top">Tori</a>
   <ul>
+    <li><a href="#luna">산타가 보낸 PT쌤</a></li>
     <li><a href="#running">위험한 러닝메이트</a></li>
     <li><a href="#kbs">KBS 씨큐리티</a></li>
     <li><a href="#wonang">원앙탐정</a></li>
+    <li><a href="#fanmv">날씨의 아이 MV</a></li>
     <li><a href="#contact">연락처</a></li>
   </ul>
 </nav>
 
 <header class="hero" id="top">
-  <video id="heroVid" autoplay muted loop playsinline poster="media/hero.jpg" src="media/hero.mp4" aria-label="「위험한 러닝메이트」 장면 모음"></video>
+  <video id="heroVid" autoplay muted playsinline poster="media/tl_hero.jpg" src="media/tl_hero.mp4" aria-label="「타케시&amp;루나」와 「위험한 러닝메이트」 장면 모음"></video>
+  <video class="seg" muted playsinline preload="none" src="media/kbs.mp4" aria-hidden="true" tabindex="-1"></video>
+  <video class="seg" muted playsinline preload="none" src="media/wonang.mp4" aria-hidden="true" tabindex="-1"></video>
+  <video class="seg" muted playsinline preload="none" src="media/mv_hero.mp4" aria-hidden="true" tabindex="-1"></video>
   <div class="cap">
-    <p class="role">AI 영상 크리에이터</p>
+    <p class="role">AI 영상 크리에이터 · 애니메이션, 드라마, 기업 영상</p>
     <h1 class="disp">Tori</h1>
     <p>세상에 없는 이야기를 기획하고,<br>AI로 직접 화면에 옮깁니다.</p>
   </div>
 </header>
 
 <section class="band" style="padding-top:8px">
-  <div class="wrap facts">
-    <a href="#running"><b>위험한 러닝메이트</b><span>1인 제작 드라마<br>5화 23분, 기획부터 편집까지 전 과정</span></a>
-    <a href="#kbs"><b>KBS 씨큐리티</b><span>6인 팀 기업 소개 영상, 기획·영상 생성<br>최종 우수팀 (3팀 중 1위)</span></a>
+  <div class="wrap facts four">
+    <a href="#luna"><b>산타가 보낸 PT쌤</b><span>1인 제작 2D 애니메이션<br>본편 6분 44초, 기획부터 완성까지</span></a>
+    <a href="#running"><b>위험한 러닝메이트</b><span>1인 제작 드라마<br>5화 23분, 기획부터 편집까지</span></a>
+    <a href="#kbs"><b>KBS 씨큐리티</b><span>6인 팀 기업 소개 영상<br>기획·영상 생성, 최종 우수팀</span></a>
     <a href="#wonang"><b>원앙탐정</b><span>4인 팀 드라마 트레일러<br>스토리 기획 참여, 영상 생성</span></a>
+    <a href="#fanmv"><b>날씨의 아이 MV</b><span>1인 제작 실사화 팬 MV<br>전체 3분 3초</span></a>
   </div>
 </section>
 
-<section class="band" id="running" style="padding-top:clamp(20px,3vw,40px)">
+<section class="band" id="luna" style="padding-top:clamp(20px,3vw,40px)">
+  <div class="wrap">
+    <div class="work-top">
+      <div>
+        <h2 class="disp">산타에게 여친을 빌었더니<br>PT쌤이 왔다</h2>
+        <p class="lead disp">타케시&amp;루나 EP1. 약골 오타쿠 타케시와<br>산타가 보낸 트레이너 루나의 2주 특훈.</p>
+        <dl class="credits">
+          <dt>장르</dt><dd>크리스마스 코미디, 2D 애니메이션</dd>
+          <dt>분량</dt><dd>본편 6분 44초 (16:9), 일본어 대사와 한국어 자막</dd>
+          <dt>기간</dt><dd>약 2주 (2026.12.08 ~ 12.22)</dd>
+          <dt>맡은 일</dt><dd>기획, 이야기, 캐릭터, 컷 연출, 이미지·영상 생성, 오류 검수, 편집·사운드 디렉팅 (1인 제작)</dd>
+          <dt>도구</dt><dd>Claude + Higgsfield MCP로 생성과 합본 작업<br>이미지: Seedream 5.5<br>영상과 목소리: Wan 3.0, Happy Wan<br>음악: ElevenLabs, 효과음: Epidemic Sound</dd>
+        </dl>
+      </div>
+      <figure style="margin-inline:0;margin-bottom:0"><div class="player">
+        <video controls preload="metadata" playsinline poster="media/tl_reel.jpg" aria-label="산타에게 여친을 빌었더니 PT쌤이 왔다, 타케시&amp;루나 EP1 본편"><source src="media/tl_full.webm" type='video/webm; codecs="av01.0.08M.08, opus"'><source src="media/tl_full.mp4" type="video/mp4"></video>
+      </div><figcaption style="margin-top:10px;color:var(--mute);font-size:14px">본편 전체, 6분 44초. 한국어 자막이 들어 있습니다.</figcaption></figure>
+    </div>
+
+    <div class="scenes" style="margin-top:clamp(32px,4vw,52px)">
+      <img src="media/tl_s_santa.jpg" alt="당첨 구슬을 뽑은 산타" loading="lazy">
+      <img src="media/tl_s_pray.jpg" alt="방에서 기도하는 타케시" loading="lazy">
+      <img src="media/tl_s_lift.jpg" alt="근육남을 들고 스쿼트하는 루나" loading="lazy">
+      <img src="media/tl_s_sd.jpg" alt="꼬마 캐릭터로 밥상을 뒤엎는 타케시" loading="lazy">
+      <img src="media/tl_s_tree.jpg" alt="눈 오는 이브의 트리 광장" loading="lazy">
+      <img src="media/tl_s_stage.jpg" alt="최종 시험 무대" loading="lazy">
+      <img src="media/tl_s_judge.jpg" alt="심사위원 세 명" loading="lazy">
+      <img src="media/tl_s_shrine.jpg" alt="새해 신사에서 비는 타케시" loading="lazy">
+    </div>
+
+    <div class="sub"><h3 class="disp">캐릭터를 끝까지 같은 얼굴로</h3><p>표정과 각도를 한 장에 모은 기준 시트를 먼저 확정하고, 컷마다 참조로 넣었습니다.</p></div>
+    <div class="cast">
+      <figure><img src="media/tl_sheet_takeshi.jpg" alt="타케시 얼굴 시트" loading="lazy"><figcaption><b>타케시</b>, 스무 살 약골 오타쿠</figcaption></figure>
+      <figure><img src="media/tl_sheet_luna.jpg" alt="루나 얼굴 시트" loading="lazy"><figcaption><b>루나</b>, 산타가 보낸 PT 선생님</figcaption></figure>
+      <figure><img src="media/tl_sheet_santa.jpg" alt="산타 얼굴 시트" loading="lazy"><figcaption><b>산타</b>, 일에 찌든 할아버지</figcaption></figure>
+    </div>
+    <p style="margin:clamp(28px,3.5vw,44px) 0 16px">옷이 바뀌면 복장별 시트를 따로 만들었습니다. 아래는 모두 영상 속 화면입니다.</p>
+    <div class="wear" tabindex="0" role="group" aria-label="복장별 타케시">
+      <figure><img src="media/tl_o_1.jpg" alt="잠옷을 입은 타케시" loading="lazy"><figcaption>잠옷, 기도하는 밤</figcaption></figure>
+      <figure><img src="media/tl_o_2.jpg" alt="겨울 외투를 입은 타케시" loading="lazy"><figcaption>겨울 외투, 헬스장 가는 길</figcaption></figure>
+      <figure><img src="media/tl_o_3.jpg" alt="운동복을 입은 타케시" loading="lazy"><figcaption>운동복, 최종 시험</figcaption></figure>
+      <figure><img src="media/tl_o_4.jpg" alt="데이트 코트를 입은 타케시" loading="lazy"><figcaption>데이트 코트, 크리스마스이브</figcaption></figure>
+      <figure><img src="media/tl_o_5.jpg" alt="새해 점퍼를 입은 타케시" loading="lazy"><figcaption>새해 점퍼, 1월 1일</figcaption></figure>
+    </div>
+
+    <div class="sub"><h3 class="disp">AI 오류를 찾아 고친 과정</h3><p>컷마다 손 개수, 의상, 소품, 공간 구조를 확인하고, 틀린 부분만 다시 만들었습니다.</p></div>
+    <div class="fixes">
+      <article class="fix"><div class="pair"><figure><img src="media/tl_f1b.jpg" alt="수정 전: 복도에 문이 두 개" loading="lazy"><figcaption>전</figcaption></figure><figure><img src="media/tl_f1a.jpg" alt="수정 후: 문 하나와 막다른 벽" loading="lazy"><figcaption>후</figcaption></figure></div>
+        <h4>문이 하나 더 생긴 복도</h4><p><span>타케시네는 복도 맨 끝 집인데, 뒤에 문이 또 보였습니다.</span><br>앞 장면의 마지막 화면과 같은 앵글로 기준 그림을 새로 만들고, 그 6초만 다시 생성해 끼웠습니다.</p></article>
+      <article class="fix"><div class="pair"><figure><img src="media/tl_f2b.jpg" alt="수정 전: 허리에 손이 하나 더 있음" loading="lazy"><figcaption>전</figcaption></figure><figure><img src="media/tl_f2a.jpg" alt="수정 후: 한 손은 허리, 한 손은 엄지" loading="lazy"><figcaption>후</figcaption></figure></div>
+        <h4>손이 세 개인 루나</h4><p><span>글로 고쳐 달라고 하면 같은 포즈가 되풀이됐습니다.</span><br>루나가 있는 자리만 흐리게 지운 그림을 기준으로 넣어, 루나만 새로 그리게 했습니다.</p></article>
+      <article class="fix"><div class="pair"><figure><img src="media/tl_f3b.jpg" alt="수정 전: 노란 눈의 타케시" loading="lazy"><figcaption>전</figcaption></figure><figure><img src="media/tl_f3a.jpg" alt="수정 후: 갈색 눈의 타케시" loading="lazy"><figcaption>후</figcaption></figure></div>
+        <h4>노랗게 변한 눈</h4><p><span>기준 시트의 갈색 눈이 노란색으로 바뀌었습니다.</span><br>눈만 따로 고친 뒤, 이후 컷도 눈을 확대해 색과 모양을 확인했습니다.</p></article>
+      <article class="fix"><div class="pair"><figure><img src="media/tl_f4b.jpg" alt="수정 전: 왼쪽 거울에 루나 잔상" loading="lazy"><figcaption>전</figcaption></figure><figure><img src="media/tl_f4a.jpg" alt="수정 후: 잔상이 사라진 거울" loading="lazy"><figcaption>후</figcaption></figure></div>
+        <h4>거울에 남은 잔상</h4><p><span>없어야 할 루나의 흐린 모습이 거울에 비쳤습니다.</span><br>지울 위치를 그림에 표시해 넘기고, 천장 조명도 기준 배경에 맞췄습니다.</p></article>
+    </div>
+  </div>
+</section>
+<div class="wrap" style="padding-inline:max(5vw,16px)"><hr class="rule"></div>
+
+<section class="band" id="running">
   <div class="wrap">
     <div class="work-top">
       <div>
@@ -189,7 +282,7 @@ hr.rule{border:0;border-top:1px solid var(--line);margin:0}
 
 <section class="band process" id="process">
   <div class="wrap">
-    <h2 class="disp">만드는 방식</h2>
+    <h2 class="disp">위험한 러닝메이트를 만든 방식</h2>
     <ol class="flow">
       <li><h3 class="disp">기획·대본</h3><p class="tool">Claude</p><p>로그라인, 5화 구성, 화마다 클리프행어</p></li>
       <li><h3 class="disp">에셋</h3><p class="tool">ChatGPT</p><p>캐릭터 시트, 배경, 소품을 먼저 만들어 컷마다 고정</p></li>
@@ -247,14 +340,33 @@ hr.rule{border:0;border-top:1px solid var(--line);margin:0}
   </div>
 </section>
 
+<div class="wrap" style="padding-inline:max(5vw,16px)"><hr class="rule"></div>
+
+<section class="band" id="fanmv">
+  <div class="wrap entry">
+    <figure style="margin:0"><div class="player"><video controls muted preload="metadata" playsinline poster="media/mv_clip.jpg" src="media/mv_full.mp4" aria-label="실사화 MV 전체, 소리 없음"></video></div><figcaption style="margin-top:10px;color:var(--mute);font-size:14px">전체 3분 3초, 소리 없음</figcaption></figure>
+    <div>
+      <h2 class="disp">「날씨의 아이」 실사화 MV</h2>
+      <p>애니메이션의 장면을 실사 화면으로 옮겨 본 개인 연습작입니다.</p>
+      <dl class="credits">
+        <dt>맡은 일</dt><dd>1인 제작</dd>
+        <dt>분량</dt><dd>3분 3초</dd>
+        <dt>도구</dt><dd>이미지: Nano Banana, 영상: Kling 3.0</dd>
+        <dt>구분</dt><dd>비공식 팬 작업. 원작과 음악의 권리는 각 권리자에게 있으며, 제작사와 관련이 없습니다.</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
 <section class="band process" id="contact">
   <div class="wrap contact">
     <div>
       <h2 class="disp">함께 만들 작품이 있다면</h2>
       <dl class="toolset" aria-label="사용 도구">
         <dt>AI 협업</dt><dd>Claude, Higgsfield MCP</dd>
-        <dt>영상</dt><dd>Wan 3.0, Seedance 2.5, Kling 3.0</dd>
-        <dt>소리</dt><dd>ElevenLabs (목소리, 효과음), Suno (음악)</dd>
+        <dt>이미지</dt><dd>Seedream 5.5, Nano Banana, ChatGPT</dd>
+        <dt>영상</dt><dd>Wan 3.0, Happy Wan, Seedance 2.5, Kling 3.0</dd>
+        <dt>소리</dt><dd>ElevenLabs (목소리, 효과음, 음악), Suno (음악), Epidemic Sound (효과음)</dd>
         <dt>편집</dt><dd>Premiere Pro</dd>
       </dl>
     </div>
@@ -295,6 +407,27 @@ hr.rule{border:0;border-top:1px solid var(--line);margin:0}
   box.querySelectorAll('.short').forEach(f=>{label(f);f.addEventListener('click',()=>{const v=f.querySelector('video');const on=v.muted;vids.forEach(o=>{o.muted=true});v.muted=!on;v.play().catch(()=>{});box.querySelectorAll('.short').forEach(label)})});
   const hv=document.getElementById('heroVid');
   if(reduce){hv.removeAttribute('autoplay');hv.pause()}
+  // After the main loop, play short cuts straight from the KBS and 원앙탐정 films: [film, start, end] in seconds.
+  const CUTS=[[0,1,3.4],[0,45,47],[1,36.4,38.6],[1,50.4,52.4],[2,0,4.3]];
+  const segs=[...document.querySelectorAll('.hero .seg')];
+  let cut=-1;
+  const cue=i=>{const c=CUTS[i];if(!c)return;const v=segs[c[0]];const go=()=>{v.currentTime=c[1]};if(v.readyState>0)go();else{v.addEventListener('loadedmetadata',go,{once:true});v.preload='auto';v.load()}};
+  const back=()=>{cut=-1;segs.forEach(v=>{v.pause();v.classList.remove('on')});hv.currentTime=0;hv.play().catch(()=>{});};
+  const next=()=>{
+    const old=cut<0?null:segs[CUTS[cut][0]];
+    cut++;
+    const c=CUTS[cut];
+    if(!c)return back();
+    const v=segs[c[0]];
+    const show=()=>{if(old&&old!==v){old.pause();old.classList.remove('on')}v.classList.add('on');v.play().catch(back);if(!CUTS[cut+1]||CUTS[cut+1][0]===c[0])return;cue(cut+1)};
+    if(old===v){v.pause();v.currentTime=c[1]}
+    const ready=()=>v.readyState>=3&&!v.seeking&&Math.abs(v.currentTime-c[1])<.5;
+    let n=0;const wait=()=>ready()?show():++n>20?back():setTimeout(wait,50);wait();
+  };
+  segs.forEach((v,i)=>v.addEventListener('timeupdate',()=>{const c=CUTS[cut];if(c&&c[0]===i&&!v.paused&&v.currentTime>=c[2])next()}));
+  segs.forEach((v,i)=>v.addEventListener('ended',()=>{const c=CUTS[cut];if(c&&c[0]===i)next()}));
+  hv.addEventListener('timeupdate',()=>{if(hv.currentTime>5&&!hv.dataset.cued){hv.dataset.cued=1;cue(0);cue(2)}});
+  hv.addEventListener('ended',()=>{if(reduce)return;hv.dataset.cued='';next()});
   document.querySelectorAll('.player video').forEach(v=>v.addEventListener('play',()=>{vids.forEach(o=>{o.muted=true});box.querySelectorAll('.short').forEach(label)}));
 }
 </script>
