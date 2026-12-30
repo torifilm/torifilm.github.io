@@ -147,13 +147,14 @@ hr.rule{border:0;border-top:1px solid var(--line);margin:0}
 .fix img{width:100%;aspect-ratio:16/9;object-fit:cover}
 .fix figcaption{position:absolute;left:0;bottom:0;padding:5px 12px;background:rgba(12,13,17,.86);font-size:14px;font-weight:500;line-height:1.4}
 .fix figure:last-child figcaption{color:var(--fox)}
+.stack{display:grid;gap:22px;align-content:start}.plan{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,3vw,36px)}.plan figure{margin:0}.plan img{width:100%}.plan figcaption{margin-top:10px;font-size:15px;color:var(--mute)}.plan figcaption b{color:var(--ink);font-weight:500}
 .fix h4{margin:14px 0 0;font-family:"Song Myung",serif;font-weight:400;font-size:22px;line-height:1.3}
 .fix p{margin:6px 0 0;font-size:15px}
 .fix p span{color:var(--mute)}
 .scenes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
 .scenes img{width:100%;aspect-ratio:16/9;object-fit:cover}
 @media(max-width:1000px){.facts.four{grid-template-columns:repeat(2,minmax(0,1fr))}.facts.four a:nth-child(odd){padding-left:0;border-left:0}.facts.four a:nth-child(n+3){border-top:1px solid var(--line)}}
-@media(max-width:820px){.fixes{grid-template-columns:minmax(0,1fr)}.cast{grid-template-columns:minmax(0,1fr)}.scenes{grid-template-columns:repeat(2,minmax(0,1fr))}.wear{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.wear figure{flex:0 0 42%;scroll-snap-align:start}}
+@media(max-width:820px){.plan{grid-template-columns:minmax(0,1fr)}.fixes{grid-template-columns:minmax(0,1fr)}.cast{grid-template-columns:minmax(0,1fr)}.scenes{grid-template-columns:repeat(2,minmax(0,1fr))}.wear{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.wear figure{flex:0 0 42%;scroll-snap-align:start}}
 @media(max-width:600px){.facts.four{grid-template-columns:minmax(0,1fr)}.facts.four a+a{border-top:1px solid var(--line);border-left:0;padding-left:0}}
 </style>
 </head>
@@ -213,12 +214,8 @@ hr.rule{border:0;border-top:1px solid var(--line);margin:0}
 
     <div class="scenes" style="margin-top:clamp(32px,4vw,52px)">
       <img src="media/tl_s_santa.jpg" alt="당첨 구슬을 뽑은 산타" loading="lazy">
-      <img src="media/tl_s_pray.jpg" alt="방에서 기도하는 타케시" loading="lazy">
       <img src="media/tl_s_lift.jpg" alt="근육남을 들고 스쿼트하는 루나" loading="lazy">
-      <img src="media/tl_s_sd.jpg" alt="꼬마 캐릭터로 밥상을 뒤엎는 타케시" loading="lazy">
       <img src="media/tl_s_tree.jpg" alt="눈 오는 이브의 트리 광장" loading="lazy">
-      <img src="media/tl_s_stage.jpg" alt="최종 시험 무대" loading="lazy">
-      <img src="media/tl_s_judge.jpg" alt="심사위원 세 명" loading="lazy">
       <img src="media/tl_s_shrine.jpg" alt="새해 신사에서 비는 타케시" loading="lazy">
     </div>
 
@@ -237,16 +234,23 @@ hr.rule{border:0;border-top:1px solid var(--line);margin:0}
       <figure><img src="media/tl_o_5.jpg" alt="새해 점퍼를 입은 타케시" loading="lazy"><figcaption>새해 점퍼, 1월 1일</figcaption></figure>
     </div>
 
+    <div class="sub"><h3 class="disp">콘티에서 완성 컷까지</h3><p>컷별 그림과 길이를 먼저 정하고, 그 그림을 기준으로 영상을 만들었습니다.</p></div>
+    <div class="plan">
+      <figure><img src="media/tl_c_board.jpg" alt="최종 시험 장면의 컷별 콘티 15장. 컷마다 시간과 내용이 적혀 있다" loading="lazy"><figcaption>최종 시험 장면의 콘티, 15컷의 순서와 길이</figcaption></figure>
+      <div class="stack">
+      <article class="fix"><div class="pair"><figure><img src="media/tl_cd1.jpg" alt="콘티: 바벨을 들어 올리는 타케시" loading="lazy"><figcaption>콘티</figcaption></figure><figure><img src="media/tl_cd2.jpg" alt="완성 컷: 바벨을 들어 올리는 타케시" loading="lazy"><figcaption>완성</figcaption></figure></div>
+        <h4>첫 번째 성공</h4><p><span>낮은 대각선 앵글, 집중선</span><br>스포츠 애니처럼 크게 과장해 기대를 끌어올립니다.</p></article>
+      <article class="fix"><div class="pair"><figure><img src="media/tl_cf1.jpg" alt="콘티: 옆에서 본 벤치프레스" loading="lazy"><figcaption>콘티</figcaption></figure><figure><img src="media/tl_cf2.jpg" alt="완성 컷: 가슴 위에서 멈춘 바벨" loading="lazy"><figcaption>완성</figcaption></figure></div>
+        <h4>세 번째 실패</h4><p><span>옆에서 본 낮은 앵글, 느린 동작</span><br>성공 컷과 반대로 집중선 없이 느리게 보여주며, 가슴 위에서 멈춘 바벨에 집중시킵니다.</p></article>
+      </div>
+    </div>
+
     <div class="sub"><h3 class="disp">AI 오류를 찾아 고친 과정</h3><p>컷마다 손 개수, 의상, 소품, 공간 구조를 확인하고, 틀린 부분만 다시 만들었습니다.</p></div>
     <div class="fixes">
       <article class="fix"><div class="pair"><figure><img src="media/tl_f1b.jpg" alt="수정 전: 복도에 문이 두 개" loading="lazy"><figcaption>전</figcaption></figure><figure><img src="media/tl_f1a.jpg" alt="수정 후: 문 하나와 막다른 벽" loading="lazy"><figcaption>후</figcaption></figure></div>
         <h4>문이 하나 더 생긴 복도</h4><p><span>타케시네는 복도 맨 끝 집인데, 뒤에 문이 또 보였습니다.</span><br>앞 장면의 마지막 화면과 같은 앵글로 기준 그림을 새로 만들고, 그 6초만 다시 생성해 끼웠습니다.</p></article>
       <article class="fix"><div class="pair"><figure><img src="media/tl_f2b.jpg" alt="수정 전: 허리에 손이 하나 더 있음" loading="lazy"><figcaption>전</figcaption></figure><figure><img src="media/tl_f2a.jpg" alt="수정 후: 한 손은 허리, 한 손은 엄지" loading="lazy"><figcaption>후</figcaption></figure></div>
         <h4>손이 세 개인 루나</h4><p><span>글로 고쳐 달라고 하면 같은 포즈가 되풀이됐습니다.</span><br>루나가 있는 자리만 흐리게 지운 그림을 기준으로 넣어, 루나만 새로 그리게 했습니다.</p></article>
-      <article class="fix"><div class="pair"><figure><img src="media/tl_f3b.jpg" alt="수정 전: 노란 눈의 타케시" loading="lazy"><figcaption>전</figcaption></figure><figure><img src="media/tl_f3a.jpg" alt="수정 후: 갈색 눈의 타케시" loading="lazy"><figcaption>후</figcaption></figure></div>
-        <h4>노랗게 변한 눈</h4><p><span>기준 시트의 갈색 눈이 노란색으로 바뀌었습니다.</span><br>눈만 따로 고친 뒤, 이후 컷도 눈을 확대해 색과 모양을 확인했습니다.</p></article>
-      <article class="fix"><div class="pair"><figure><img src="media/tl_f4b.jpg" alt="수정 전: 왼쪽 거울에 루나 잔상" loading="lazy"><figcaption>전</figcaption></figure><figure><img src="media/tl_f4a.jpg" alt="수정 후: 잔상이 사라진 거울" loading="lazy"><figcaption>후</figcaption></figure></div>
-        <h4>거울에 남은 잔상</h4><p><span>없어야 할 루나의 흐린 모습이 거울에 비쳤습니다.</span><br>지울 위치를 그림에 표시해 넘기고, 천장 조명도 기준 배경에 맞췄습니다.</p></article>
     </div>
   </div>
 </section>
